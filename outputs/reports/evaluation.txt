@@ -1,0 +1,14 @@
+Dự Đoán Hủy Đặt Phòng Khách Sạn - Báo Cáo Đánh Giá Mô Hình
+======================================================================
+
+Tóm Tắt Hiệu Suất Mô Hình:
+----------------------------------------------------------------------
+                          model     F1  PR_AUC  Accuracy
+     Random Forest (Supervised) 0.9999     1.0    1.0000
+Self-Training (Semi-Supervised) 0.9984     1.0    0.9984
+
+======================================================================
+Phát Hiện Chính:
+- Random Forest đạt hiệu suất gần như hoàn hảo (F1=0.9999)
+- Học bán giám sát duy trì độ chính xác cao (F1=0.9984) với 10% dữ liệu có nhãn
+- Đặc trưng dự đoán hàng đầu: reservation_status (70.5% độ quan trọng)
